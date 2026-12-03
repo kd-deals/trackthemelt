@@ -1,6 +1,33 @@
 {
  "releases": [
   {
+   "image": "https://trackthemint.com/img/26drg-52e3d7bc.webp",
+   "name": "Comic Art 24-Karat Gold Proof Coin \u2013 Robin\u2122",
+   "price_cents": 291000,
+   "release_date": "2026-12-03T17:00:00Z",
+   "sku": "26DRG",
+   "status": "Upcoming",
+   "url": "https://trackthemint.com/product/26drg-comic-art-24-karat-gold-proof-coin-robin/"
+  },
+  {
+   "image": "https://trackthemint.com/img/26drs1-c8192cf7.webp",
+   "name": "Comic Art One Ounce Silver Medal \u2013 Robin\u2122",
+   "price_cents": 20000,
+   "release_date": "2026-12-03T17:00:00Z",
+   "sku": "26DRS1",
+   "status": "Upcoming",
+   "url": "https://trackthemint.com/product/26drs1-comic-art-one-ounce-silver-medal-robin/"
+  },
+  {
+   "image": "https://trackthemint.com/img/26drs2-c47323ac.webp",
+   "name": "Comic Art 2.5 Ounce Silver Medal \u2013 Robin\u2122",
+   "price_cents": 40000,
+   "release_date": "2026-12-03T17:00:00Z",
+   "sku": "26DRS2",
+   "status": "Upcoming",
+   "url": "https://trackthemint.com/product/26drs2-comic-art-2-5-ounce-silver-medal-robin/"
+  },
+  {
    "image": "https://trackthemint.com/img/26sqbz-8f545271.webp",
    "name": "Semiquincentennial President Donald J. Trump 2026 $1 Coin (1,000-Coin Bag)",
    "price_cents": 135000,
@@ -26,33 +53,6 @@
    "sku": "S831",
    "status": "Available",
    "url": "https://trackthemint.com/product/s831-herbert-hoover-presidential-silver-medal/"
-  },
-  {
-   "image": "https://trackthemint.com/img/b4000-0bd7b8cd.webp",
-   "name": "$1 \u2013 50 Note Sheet (Atlanta) Series 2021",
-   "price_cents": 6250,
-   "release_date": "2026-11-17T17:00:00Z",
-   "sku": "B4000",
-   "status": "Sold out",
-   "url": "https://trackthemint.com/product/b4000-1-50-note-sheet-atlanta-series-2021/"
-  },
-  {
-   "image": "https://trackthemint.com/img/b4001-307706af.webp",
-   "name": "$1 \u2013 25 Note Sheet (Atlanta) Series 2021",
-   "price_cents": 3125,
-   "release_date": "2026-11-17T17:00:00Z",
-   "sku": "B4001",
-   "status": "Sold out",
-   "url": "https://trackthemint.com/product/b4001-1-25-note-sheet-atlanta-series-2021/"
-  },
-  {
-   "image": "https://trackthemint.com/img/b4002-16c6a2d9.webp",
-   "name": "$1 \u2013 20 Note Sheet (Atlanta) Series 2021",
-   "price_cents": 2500,
-   "release_date": "2026-11-17T17:00:00Z",
-   "sku": "B4002",
-   "status": "Sold out",
-   "url": "https://trackthemint.com/product/b4002-1-20-note-sheet-atlanta-series-2021/"
   }
  ]
 }
