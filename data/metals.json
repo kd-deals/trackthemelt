@@ -17,10 +17,10 @@
    "unit": "lb"
   },
   "NI": {
-   "as_of": "2026-12-08T00:00:00Z",
+   "as_of": "2026-12-09T00:00:00Z",
    "grams_per_unit": 453.59237,
    "name": "Nickel",
-   "price": 6.833369,
+   "price": 6.87646,
    "source": "manual",
    "unit": "lb"
   },
@@ -57,10 +57,10 @@
    "unit": "ozt"
   },
   "ZN": {
-   "as_of": "2026-12-08T00:00:00Z",
+   "as_of": "2026-12-09T00:00:00Z",
    "grams_per_unit": 453.59237,
    "name": "Zinc",
-   "price": 1.578955,
+   "price": 1.589161,
    "source": "manual",
    "unit": "lb"
   }
