@@ -1,6 +1,15 @@
 {
  "releases": [
   {
+   "image": "https://trackthemint.com/img/26al-7e47fc08.webp",
+   "name": "20th Anniversary American Buffalo 2026 One-Tenth Ounce Gold Reverse Proof Coin",
+   "price_cents": 60000,
+   "release_date": "2026-12-10T17:00:00Z",
+   "sku": "26AL",
+   "status": "Upcoming",
+   "url": "https://trackthemint.com/product/26al-20th-anniversary-american-buffalo-2026-one-tenth-ounce-gold-reverse-proof-coin/"
+  },
+  {
    "image": "https://trackthemint.com/img/26drg-52e3d7bc.webp",
    "name": "Comic Art 24-Karat Gold Proof Coin \u2013 Robin\u2122",
    "price_cents": 303000,
@@ -44,15 +53,6 @@
    "sku": "26SQG",
    "status": "Available",
    "url": "https://trackthemint.com/product/26sqg-semiquincentennial-president-donald-j-trump-24k-gold-proof-coin/"
-  },
-  {
-   "image": "https://trackthemint.com/img/s831-58879668.webp",
-   "name": "Herbert Hoover Presidential Silver Medal",
-   "price_cents": 16400,
-   "release_date": "2026-11-18T17:00:00Z",
-   "sku": "S831",
-   "status": "Available",
-   "url": "https://trackthemint.com/product/s831-herbert-hoover-presidential-silver-medal/"
   }
  ]
 }
