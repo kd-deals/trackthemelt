@@ -1,10 +1,10 @@
 {
  "metals": {
   "HG": {
-   "as_of": "2026-12-16T23:59:59Z",
+   "as_of": "2026-12-17T23:59:59Z",
    "grams_per_unit": 453.59237,
    "name": "Copper",
-   "price": 5.2801,
+   "price": 5.3434,
    "source": "gold-api",
    "unit": "lb"
   },
@@ -25,34 +25,34 @@
    "unit": "lb"
   },
   "XAG": {
-   "as_of": "2026-12-16T23:59:59Z",
+   "as_of": "2026-12-17T23:59:59Z",
    "grams_per_unit": 31.1034768,
    "name": "Silver",
-   "price": 42.555,
+   "price": 43.3055,
    "source": "gold-api",
    "unit": "ozt"
   },
   "XAU": {
-   "as_of": "2026-12-16T23:59:59Z",
+   "as_of": "2026-12-17T23:59:59Z",
    "grams_per_unit": 31.1034768,
    "name": "Gold",
-   "price": 3663.77,
+   "price": 3690.24,
    "source": "gold-api",
    "unit": "ozt"
   },
   "XPD": {
-   "as_of": "2026-12-16T23:59:59Z",
+   "as_of": "2026-12-17T23:59:59Z",
    "grams_per_unit": 31.1034768,
    "name": "Palladium",
-   "price": 882.0,
+   "price": 918.5,
    "source": "gold-api",
    "unit": "ozt"
   },
   "XPT": {
-   "as_of": "2026-12-16T23:59:59Z",
+   "as_of": "2026-12-17T23:59:59Z",
    "grams_per_unit": 31.1034768,
    "name": "Platinum",
-   "price": 1300.61,
+   "price": 1324.99,
    "source": "gold-api",
    "unit": "ozt"
   },
